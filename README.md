@@ -1,12 +1,15 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Yuvraj%20Singh&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20Student%20%7C%20AI/ML%20%26%20Full%20Stack%20Developer&descAlignY=58&descSize=16" width="100%" />
 
-  <p>
-    <a href="https://yuvraj2511.github.io/resume/"><img src="https://img.shields.io/badge/🌐_View_Online_Resume-2563EB?style=for-the-badge" alt="Online Resume"/></a>
-    <a href="https://github.com/Yuvraj2511/resume/raw/main/Yuvraj%20RESUME.pdf"><img src="https://img.shields.io/badge/📄_Download_PDF-7C3AED?style=for-the-badge" alt="Download PDF"/></a>
-    <a href="https://www.linkedin.com/in/yuvraj-singh-10682028a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="mailto:0yuvraj456@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  </p>
+# 🚀 Yuvraj Singh
+### B.Tech Computer Science Student at VIT Vellore | AI/ML & Full Stack Developer
+
+<p>
+  <a href="https://yuvraj2511.github.io/resume/"><img src="https://img.shields.io/badge/🌐_View_Online_Resume-2563EB?style=for-the-badge" alt="Online Resume"/></a>
+  <a href="https://github.com/Yuvraj2511/resume/raw/main/Yuvraj%20RESUME.pdf"><img src="https://img.shields.io/badge/📄_Download_PDF-7C3AED?style=for-the-badge" alt="Download PDF"/></a>
+  <a href="https://www.linkedin.com/in/yuvraj-singh-10682028a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:0yuvraj456@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
 </div>
 
 ---
@@ -81,16 +84,8 @@ Passionate **B.Tech Computer Science student at VIT Vellore** building scalable 
 
 ---
 
-### 📈 GitHub Analytics
+### 📈 GitHub Activity
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Yuvraj2511&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yuvraj2511&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Yuvraj2511&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
-```[cite: 1, 4, 5, 6]
-
-### What makes this stand out on GitHub:
-* **Dynamic Wave Header:** Adds a clean animated banner at the top instead of plain H1 text.
-* **Side-by-Side Cards:** Uses borderless HTML `<table>` layouts so your **Tech Stack** and **Featured Projects** appear in two columns instead of one long vertical list[cite: 6].
-* **Color-Coded Pill Badges:** Replaces plain bulleted text with `shields.io` icon badges[cite: 6].
-* **Structured Table:** Organizes your Yinolite internship and Oracle certifications cleanly with credential IDs[cite: 4, 5].
