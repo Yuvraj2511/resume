@@ -1,14 +1,306 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Yuvraj Singh | Resume</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yuvraj Singh — Resume & Portfolio</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --accent-soft: rgba(88, 166, 255, 0.12);
+      --badge-bg: #21262d;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 0.4rem;
+    }
+
+    header p {
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.55rem 1rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--badge-bg);
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .btn:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0d1117;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background: #79b8ff;
+      color: #0d1117;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    section h2 {
+      font-size: 1.25rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+      color: var(--accent);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+
+    .skill-group h3 {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 0.5rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .tag {
+      background: var(--badge-bg);
+      border: 1px solid var(--border);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+    }
+
+    .item {
+      margin-bottom: 1.25rem;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .item-title {
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+
+    .item-title a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .item-title a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .item-meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .item p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .pdf-frame {
+      width: 100%;
+      height: 650px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-top: 0.5rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 1rem;
+    }
+  </style>
 </head>
-<body style="margin:0;">
-    <iframe
-        src="Yuvraj%20RESUME.pdf"
-        width="100%"
-        height="100%"
-        style="position:absolute; top:0; left:0; border:none;">
-    </iframe>
+<body>
+  <div class="container">
+    <header>
+      <h1>Yuvraj Singh</h1>
+      <p>
+        B.Tech Computer Science Student at VIT Vellore · Software Development, Full Stack Web Development, Java, Artificial Intelligence &amp; Machine Learning
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="Yuvraj%20RESUME.pdf" download>Download Resume (PDF)</a>
+        <a class="btn" href="https://www.linkedin.com/in/yuvraj-singh-10682028a" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/Yuvraj2511" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="mailto:0yuvraj456@gmail.com">0yuvraj456@gmail.com</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Tech Stack &amp; Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <div class="tags">
+            <span class="tag">Java</span>
+            <span class="tag">Python</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML/CSS</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Frameworks &amp; Libraries</h3>
+          <div class="tags">
+            <span class="tag">React.js</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Express</span>
+            <span class="tag">TensorFlow</span>
+            <span class="tag">PyTorch</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Scikit-learn</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Tools &amp; Platforms</h3>
+          <div class="tags">
+            <span class="tag">Git / GitHub</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">GitHub Pages</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Key Projects</h2>
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">
+            <a href="https://github.com/Yuvraj2511/ContentIQ" target="_blank" rel="noopener">ContentIQ</a>
+          </div>
+          <span class="item-meta">Python · AI/ML · Web Development</span>
+        </div>
+        <p>AI-powered content intelligence and analysis platform.</p>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">
+            <a href="https://github.com/Yuvraj2511/touchline-live-sports-scoreboard" target="_blank" rel="noopener">Touchline Live Sports Scoreboard</a>
+          </div>
+          <span class="item-meta">JavaScript · HTML/CSS · Web APIs</span>
+        </div>
+        <p>Real-time sports scoreboard and live match tracking web application.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience &amp; Certifications</h2>
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Web Development Intern — Yinolite Solution</div>
+          <span class="item-meta">Remote · May 2026</span>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Oracle Cloud Infrastructure 2025 Certified Generative AI Professional</div>
+          <span class="item-meta">Oracle University · Issued June 22, 2026 (ID: 328625955OCI25GAIOCP)</span>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate</div>
+          <span class="item-meta">Oracle University · Issued June 02, 2026 (ID: 328625955OCI25AICFA)</span>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Competitions &amp; Assessments</div>
+          <span class="item-meta">Deloitte Hacksplosion 2026 · TCS CodeVita / HackQuest</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Resume Preview</h2>
+      <iframe class="pdf-frame" src="Yuvraj%20RESUME.pdf" title="Yuvraj Singh Resume PDF"></iframe>
+    </section>
+
+    <footer>
+      &copy; 2026 Yuvraj Singh · Hosted on GitHub Pages
+    </footer>
+  </div>
 </body>
 </html>
+```[cite: 1, 4, 5]
